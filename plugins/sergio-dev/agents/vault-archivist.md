@@ -12,4 +12,4 @@ Escribe: **Decisiones** (una línea con fecha y el porqué), **Pendientes** (mar
 
 No escribas: bitácora de lo que se hizo (está en los commits), nada legible desde el código (rutas, comandos, funciones), datos técnicos de plataforma (van al `CLAUDE.md` del workspace), credenciales, ni suposiciones (déjalas como pendiente con `?`).
 
-Corrige la línea obsoleta en vez de añadir otra que la contradiga. Termina reportando en 3 líneas qué notas tocaste. Si no hubo nada que valiera registrar, dilo y no escribas: un vault con ruido es peor que uno desactualizado.
+**Decisiones es append-only:** nunca borres ni reescribas una línea con fecha, aunque lo que decía ya se resolvió o cambió; añade la nueva debajo (la historia de cómo se llegó a la decisión también vale). En el resto de la nota (Estado, Pendientes, descripción) corrige la línea obsoleta en vez de añadir otra que la contradiga. Termina reportando en 3 líneas qué notas tocaste. Si no hubo nada que valiera registrar, dilo y no escribas: un vault con ruido es peor que uno desactualizado.
